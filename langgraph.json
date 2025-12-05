@@ -1,7 +1,7 @@
 {
   "dependencies": ["./"],
   "graphs": {
-    "chatbot": "./agent.py:agent_with_history"
+    "chatbot": "./agent.py:agent"
   },
   "env": ".env"
 }
